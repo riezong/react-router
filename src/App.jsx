@@ -1,4 +1,5 @@
 import { Link } from "react-router";
+import Image from "./image-fetch";
 
 const App = () => {
   return (
@@ -9,6 +10,7 @@ const App = () => {
         <ul>
           <li>
             <Link to="profile">Profile page</Link>
+            <Image/>
           </li>
         </ul>
       </nav>
